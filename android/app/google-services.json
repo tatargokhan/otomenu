@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652898624907",
+    "project_id": "cafemenu-8110e",
+    "storage_bucket": "cafemenu-8110e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652898624907:android:cc72cda14092c7d4adbb8e",
+        "android_client_info": {
+          "package_name": "cafe.menu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT53JYKncCWoCHWRhFFOZK37_fPG3L6Uo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
